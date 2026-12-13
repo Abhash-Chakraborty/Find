@@ -80,8 +80,8 @@ where = ["src"]
 dev = [
   "pytest==9.1.1",
   "pytest-asyncio==1.4.0",
-  "black==26.10.1",
-  "ruff==0.17.2",
+  "black==26.12.0",
+  "ruff==0.17.7",
   "pip-audit==2.10.1",
   "scikit-learn==1.9.1",
   # Used only by the standalone OCR benchmark scripts (scripts/benchmark_ocr_variants.py
